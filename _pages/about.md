@@ -21,7 +21,7 @@ redirect_from:
 
 I am a postdoctoral researcher working under the supervision of [Taiji Suzuki](https://ibis.t.u-tokyo.ac.jp/suzuki/). I obtained my Ph.D. from the University of Tokyo, where I was fortunate to be advised by [Masashi Sugiyama](http://www.ms.k.u-tokyo.ac.jp/sugi/).  I got my B.S. from Zhejiang University with major in Statistics.
 
-Research Interests: sampling, diffusion models and optimization.
+Research Interests: sampling, diffusion models, and optimization.
 
 
 # Past Visits
